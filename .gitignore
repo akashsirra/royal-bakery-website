@@ -6,3 +6,7 @@ dist/
 .env.*
 !.env.example
 .DS_Store
+
+# Private artwork preview; confirm reuse rights before publishing.
+/public/royal-preview/
+/royal-asset-notes/
